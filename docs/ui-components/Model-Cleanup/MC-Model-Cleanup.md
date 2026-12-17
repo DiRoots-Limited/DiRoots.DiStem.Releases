@@ -47,6 +47,14 @@ Use the checkboxes in the left-hand menu to manage the type of items to be clean
 ![DiStem Model Cleanup - navigation](../../../assets\images\ModelCleanup\MC-Navigation.gif)  
 <sub>Note: the version on the image may not reflect the latest version of the application.</sub>
 
+### Delete unplaced rooms and spaces
+
+1. In **Cleanup scope**, select **Rooms**, **Spaces**, or both.
+2. Keep **Include used elements** cleared to see only unplaced rooms and spaces. Entries appear as `Number - Name`. A section is hidden if it has no unplaced items.
+3. Check the entries you want to delete. Click **Clean**, review the selected items, and type `DELETE` to confirm.
+
+A placed room or space that is not enclosed still counts as used. Selecting **Include used elements** also shows placed rooms and spaces, including those that are not enclosed.
+
 ### Filter
 
 #### Show unused only
