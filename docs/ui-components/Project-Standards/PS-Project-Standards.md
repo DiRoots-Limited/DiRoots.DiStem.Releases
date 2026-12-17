@@ -44,6 +44,14 @@ Open the source project and at least one target project before transferring elem
    ![DiStem Project Standards - Standards elements steps](../../../assets\images\ProjectStandard\DS-SelectElements.gif)<br />
    <sub>Note: the version on the image may not reflect the latest version of the application.</sub>
 
+### Transfer scope boxes
+
+Open the source and target projects in the same Revit session. If the source model is linked into the target project, open the source model separately.
+
+1. In **Project Standards**, select the source project, then find **Scope Boxes** in the element list.
+2. Check the scope boxes you want to copy and select the target projects.
+3. Click **Transfer**, then check the target projects for the copied scope boxes.
+
 ## Modify
 
 Before transferring elements, make any required name changes.
